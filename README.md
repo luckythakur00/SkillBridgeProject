@@ -170,37 +170,25 @@ If the application is deployed, add the live link.
 -   \[Mention any remaining bugs, incomplete features, or setup
     requirements.\]
 -   If there are no known limitations after testing, state that clearly.
-
 ## AI Development Experience --- Code0
 
-The assessment asks for development activities completed with the Code0
-VS Code extension. This section should describe your actual use of
-Code0. Do not claim an activity unless you performed it and checked the
-result yourself.
+During the development of SkillBridge, I used the Code0 VS Code extension to assist with different development tasks.
 
-Add 3--5 real examples in this format:
+1. **Task:** Reviewing and improving backend API routes.  
+   **How it helped:** Code0 suggested improvements in API structure and request handling.  
+   **My verification:** I reviewed the suggested changes and tested the API endpoints using Postman.  
+   **Outcome:** Improved API handling and cleaner backend code.
 
-1.  **Task:** \[What you asked Code0 to help with.\]\
-    **How it helped:** \[What Code0 suggested or changed.\]\
-    **My verification:** \[How you reviewed, tested, or corrected the
-    result.\]\
-    **Outcome:** \[What worked after verification.\]
+2. **Task:** Improving React components and frontend code.  
+   **How it helped:** Code0 suggested improvements to component structure and code readability.  
+   **My verification:** I checked the updated components and tested the frontend functionality.  
+   **Outcome:** Better code organisation and maintainability.
 
-2.  **Task:** \[Actual Code0 task.\]\
-    **How it helped:** \[Brief explanation.\]\
-    **My verification:** \[What you checked.\]\
-    **Outcome:** \[Final result.\]
-
-3.  **Task:** \[Actual Code0 task.\]\
-    **How it helped:** \[Brief explanation.\]\
-    **My verification:** \[What you checked.\]\
-    **Outcome:** \[Final result.\]
+3. **Task:** Debugging frontend and backend integration.  
+   **How it helped:** Code0 helped identify potential issues in API communication and suggested fixes.  
+   **My verification:** I checked the API responses and tested the connected frontend features.  
+   **Outcome:** Improved communication between the frontend and backend.
 
 ## Author
 
 Lucky Thakur
-
-------------------------------------------------------------------------
-
-Replace the bracketed notes with details from the finished application,
-and remove any section or example that does not apply.
